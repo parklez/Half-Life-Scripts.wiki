@@ -6,7 +6,7 @@ If it says `couldn't exec userconfig.cfg`, make sure the file exists on your mod
 
 ### Performance Issues / Tips
 For the use of scripts (and running this game in general), the computer must be running stable at a given frame rate at all times. This is hard to maintain ideally, however certain measures can help to achieve such thing.
-**Note for AMD/Intel graphics users:** OpenGL support on AMD is noticeably bad compared to NVIDIA's, and Bunnymod XT relies on this backend. Therefore... sorry to tell you that.
+**Note for AMD/Intel graphics users:** OpenGL support on AMD is noticeably bad compared to NVIDIA's, and Bunnymod XT relies on this backend.
 
 - For Windows 7/Vista, you may set hl.exe priority to "High" using the Task Manager (CTRL+ESC+SHIFT).
 - Using the console "~" set `r_dynamic 0` and `r_decals 1`, the first command disables dynamic lighting such as explosions, flashlight and environment, the second will limit the amount of decals like blood and dust.
