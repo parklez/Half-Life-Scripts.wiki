@@ -1,5 +1,9 @@
 Welcome to the Half-Life-Scripts wiki!
 
+### Common mistakes
+If the console says `unknown command bxt_append`, make sure Bunnymod XT is injected.
+If it says `couldn't exec userconfig.cfg`, make sure the file exists on your mod dir (valve, valve_WON or similar).
+
 ### Performance Issues / Tips
 For the use of scripts (and running this game in general), the computer must be running stable at a given frame rate at all times. This is hard to maintain ideally, however certain measures can help to achieve such thing.
 *Note for AMD/Intel graphics users:* OpenGL support on AMD is noticeably bad compared to NVIDIA's, and Bunnymod XT relies on this backend. Therefore... sorry to tell you that.
