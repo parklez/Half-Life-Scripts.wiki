@@ -24,11 +24,10 @@ Writing saves into disk may cause a long freeze up to 1 second on worst cases, o
 The latest steam build as of 2017 is known for having inconsistent loading times from saves. Previous releases have consistent/predictable reload times.
 
 #### Mod dir Fallback
-When a mod is running such as `cstrike`, `gearbox`, `valve_WON`, etc, and a asset is required and not found, the engine looks for it under `valve` which is the default game, and it's known to increase lag since it's an extra task the game must do to. It's known to be awful on linux, level transitions can easily take 5 seconds instead of a few milliseconds. As for windows, it's quite noticeable on steampipe (engines builds from 2013 to present) but passable on older builds. If you seek for maximum performance, you may merge your mod into `valve` dir, preferably only `valve_WON`, the others may crash or malfunction.
+When a mod is running such as `cstrike`, `gearbox`, `valve_WON`, etc, and a asset is required and not found, the engine looks for it under `valve` which is the default game, it increases lag since it's an extra task the engine must do. It's known to be awful on linux, level transitions can easily take 5 seconds instead of a few milliseconds. As for windows, it's quite noticeable on steampipe (engines builds from 2013 to present) but passable on older builds. If you seek for maximum performance, you may merge your mod into `valve` dir, preferably only `valve_WON`, the others may crash or malfunction.
 
 ### cmd name / _special
-Half-Life's `client.dll` between release and pre-steam (WON patches) has `cmd name`, and from Steam port circa 2003 up until 2013 has `_special`, both work as a way of parsing stuff into the end of the command buffer from within a script, which allows looping scripts and receiving player inputs at the same time. Valve in 2013 decided to patch these altogether at engine level¹ so no `cmd name` nor `_special` can be used. That's why BunnymodXT's `bxt_append` is the best way to get this functionality everywhere.
-*¹citation needed*
+Half-Life's `client.dll` between release and pre-steam (via WON patches) has `cmd name`, and from Steam port circa 2003 up until 2013 has `_special`, both work as a way of parsing stuff into the end of the command buffer from within a script, which allows looping scripts and receiving player inputs at the same time. Valve in 2013 decided to patch these altogether at engine level¹ so no `cmd name` nor `_special` can be used. That's why Bunnymod XT's `bxt_append` is used to cover any engine version or mod. *¹citation needed*
 
 ### Common scripting console commands
 `wait` stops command parsing until the next frame.
