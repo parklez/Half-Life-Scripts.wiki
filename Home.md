@@ -1,8 +1,10 @@
 Welcome to the Half-Life-Scripts wiki!
 
+Click on the side panel to the right to learn how to write your own scripts.
+
 ### Common errors
-- `unknown command bxt_append`: Injected Bunnymod XT.
-- `couldn't exec userconfig.cfg`: make sure the file exists on your mod dir (valve, valve_WON or similar).
+- `unknown command bxt_append`: Bunnymod XT is not injected.
+- `couldn't exec userconfig.cfg`: The file isn't on the correct mod dir (valve, valve_WON or similar).
 
 ### Mod dir
 Mod directory is basically the directory the engine works with, launching hl.exe with `-game <dir>` parameter. Counter-Strike for example uses "cstrike".
