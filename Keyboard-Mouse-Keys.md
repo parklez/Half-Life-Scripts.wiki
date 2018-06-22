@@ -1,4 +1,5 @@
 ### List of key names
+Most keys can be bound normally, including numbers and F keys from F1 to F12.
 #### Keyboard Keys: Names of Keybinds
 - Left Shift: SHIFT
 - Left Ctrl: CTRL
