@@ -47,7 +47,7 @@ Most keys can be bound normally, including numbers and F keys from F1 to F12.
 - "*": KP_MULTIPLY
 - "/":KP_SLASH
 ---
-#### Mouse Wheel Direction: Names of Keybinds
+#### Mouse Wheel Direction or Key: Names of Keybinds
 - Mouse Wheel Up: MWHEELUP
 - Mouse Wheel Down: MWHEELDOWN
 - Mouse Left Click: MOUSE1
