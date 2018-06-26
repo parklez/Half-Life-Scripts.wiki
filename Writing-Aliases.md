@@ -12,19 +12,19 @@ The workaround is to create an alias for "fps_max 20":
 alias fps20 "fps_max 20"
 alias stuff "bind x fps20"
 ``` 
-### Key holding/release sensitive alias:
+### + and - command alias:
 When a key is pressed, +command is called, and when released, -command.
 ```
 alias +command "arg1;arg2 var;argN"
 alias -command "arg3;argN"
 ```
-Simple key-press script for switching fps_max:
+Simple key-hold script for switching fps_max:
 ```
 alias +fps20 "fps_max 20"
 alias -fps20 "fps_max 100"
 bind z +fps20
 ```
-***Note: All `-command` aliases are called (alongside any -keybinds) when the menu is open OR a save is loaded.***
+***Note: All `-command` aliases are called (alongside with any -keybind) when the menu is open OR a save is loaded.***
 
 ### Looping alias
 `bxt_append` currently allows custom command names whereas `special` and `cmd` are tied to `_special` and `name` respectively.
@@ -46,6 +46,8 @@ alias mainloop "arg1;arg2 var;special"
 alias +script "alias _special mainloop;mainloop"
 alias -script "alias _special"
 ```
+### Nested aliases
+TODO\
 Take a look at the main page and check how the bunnyhop looping script works in steps, in a way that it freely allows user inputs between +jump/wait/-jump/wait. Jumpbug scripts are basically a long chain of `wait`s that serve as a way for timing -duck;+jump at the right frame.
 
 ### Some command definitions TODO
