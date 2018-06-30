@@ -11,15 +11,16 @@ Mod directory is basically the directory the engine works with, launching hl.exe
 
 ### Performance Issues / Tips
 While scripting (and running this game in general), the computer must be running stable at a given frame rate at all times. This is hard to maintain ideally, however certain measures can help to achieve such thing.
-***Note for AMD/Intel graphics users: OpenGL support on AMD is noticeably bad compared to NVIDIA's, and Bunnymod XT relies on this backend. D3D support is no more on steampipe and software mode only supports up to 72 fps.***
+**Note for AMD/Intel graphics users: OpenGL support on AMD is noticeably bad compared to NVIDIA's, and Bunnymod XT relies on this backend. D3D support is no more on steampipe and software mode only supports up to 72 fps.**
 
-- If you experience a 60/75 fps cap, disable vsync using the graphics card's control panel.
+- If you experience a 60 fps cap, disable vsync using your graphics card's control panel.
 - For Windows 7/Vista, you may set hl.exe priority to "High" using the Task Manager (CTRL+ESC+SHIFT).
 - Using the console "~" set `r_dynamic 0` and `r_decals 1`, the first command disables dynamic lighting such as explosions, flashlight and environment, the second will limit the amount of decals like blood and dust.
 - Launch the game at a lower resolution like 800x600
 - If your Half-Life build dates from 2013 or later, you may enable "Low video quality" under video options.
 - Certain Half-Life builds *may* run better on your hardware, you can try using latest from your steam account, GoldSource Package 2.1 (2009) [link](https://forums.sourceruns.org/index.php?topic=2702.0) or Half-Life 2005 [link](https://www.dropbox.com/s/0xx5374hfewzh74/Half-Life%202005%20WON.zip?dl=0)
 - If you're capable of setting thread affinity for Half-Life, you may notice improvements, somehow on more than capable machines the game can't run properly.
+- Check if the game is using your dedicated GPU instead of CPU's integrated graphics with `gl_dump`.
 
 #### Stutters / Freezes
 The memory manager allocates certain assets dynamically from the disk into memory such as speech, explosions, maps, etc and you may notice freezes when AI speak and or longer loading screens on a first encounter. It's possible to increase the memory size using `-heapsize <value in kilobytes>` but I personally noticed no real improvement, the default value is more than enough. The best thing you can do is to load a few save files through the game and play a bit so the game can load some of these assets.
