@@ -58,3 +58,5 @@ Take a look at the main page and check how the bunnyhop looping script works in 
 `cl_pitchdown` - max angle for looking down.\
 `fps_max` - limits frame-rate, values are 4-byte float precise.\
 `spk` or `speak` - plays .wav files from the "sounds" folder. It's possible to chain files together using a comma ".".
+
+Further reading [https://www.l4dnation.com/wiki/Scripting](https://www.l4dnation.com/wiki/Scripting)
